@@ -1,0 +1,12 @@
+/Binaries/
+/Content/Anatomy/
+/Content/AnatomyData/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Dist/
+*.sln
+/AnatomyData/
+/Build/Windows/FileOpenOrder/
+__pycache__/
+*.pyc
