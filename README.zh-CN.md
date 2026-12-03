@@ -4,6 +4,12 @@
 
 姿里是一款 Windows 三维人体剖面查看器。可以拖动关节或暂停动画，在当前姿势下观察骨骼、肌肉和内脏的截面。
 
+## Windows 版下载
+
+[Windows x64 完整包](https://github.com/nanbo0ne/poseslice/releases/download/v0.3.3/PoseSlice-v0.3.3-Windows-x64.zip) · [v0.3.3 源码](https://github.com/nanbo0ne/poseslice/tree/v0.3.3)
+
+将整个 ZIP 解压到同一文件夹，然后双击 `解剖检查器.exe`。包内含人体模型和运行程序，无需另外安装虚幻引擎。
+
 ## 功能
 
 - 主切面是可以移动和旋转的无限平面。局部剖切可添加圆盘，每个圆盘独立设置半径，每个切面独立设置分离距离。

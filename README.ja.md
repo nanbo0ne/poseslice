@@ -4,6 +4,12 @@
 
 PoseSlice は、ポーズをつけた 3D 人体モデルの断面を観察する Windows 用ビューアです。関節を動かすか、アニメーションを一時停止して、その姿勢での骨・筋肉・臓器の断面を確認できます。
 
+## Windows 版のダウンロード
+
+[Windows x64 完全版](https://github.com/nanbo0ne/poseslice/releases/download/v0.3.3/PoseSlice-v0.3.3-Windows-x64.zip) · [v0.3.3 ソースコード](https://github.com/nanbo0ne/poseslice/tree/v0.3.3)
+
+ZIP 全体を同じフォルダーに展開し、`解剖检查器.exe` を起動してください。人体モデルと実行ファイルが含まれており、Unreal Engine を別途インストールする必要はありません。
+
 ## 機能
 
 - 無限に広がる主切断面を移動・回転できます。局所を観察するには円盤を追加します。円盤の半径と各切断面の分離間隔は個別に設定できます。

@@ -4,6 +4,12 @@
 
 PoseSlice는 Windows용 3D 인체 단면 뷰어입니다. 관절을 움직이거나 동작의 한 프레임을 선택한 뒤, 그 자세에서 뼈·근육·장기의 단면을 관찰할 수 있습니다.
 
+## Windows용 다운로드
+
+[Windows x64 전체 패키지](https://github.com/nanbo0ne/poseslice/releases/download/v0.3.3/PoseSlice-v0.3.3-Windows-x64.zip) · [v0.3.3 소스 코드](https://github.com/nanbo0ne/poseslice/tree/v0.3.3)
+
+ZIP 파일 전체를 한 폴더에 풀고 `解剖检查器.exe`를 실행하세요. 인체 모델과 실행 파일이 포함되어 있어 Unreal Engine을 따로 설치할 필요가 없습니다.
+
 ## 기능
 
 - 주 절단면은 무한 평면이며 위치와 각도를 바꿀 수 있습니다. 국소 단면을 보려면 원형 절단면을 추가하세요. 각 원판의 반경과 각 절단면의 분리 간격을 개별적으로 조절할 수 있습니다.

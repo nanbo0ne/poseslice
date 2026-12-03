@@ -4,6 +4,12 @@
 
 PoseSlice is a Windows viewer for cross-sections of a posed 3D anatomy model. Move a joint or pause an animation to examine the bones, muscles and organs at that frame.
 
+## Windows download
+
+[Full Windows x64 package](https://github.com/nanbo0ne/poseslice/releases/download/v0.3.3/PoseSlice-v0.3.3-Windows-x64.zip) · [v0.3.3 source code](https://github.com/nanbo0ne/poseslice/tree/v0.3.3)
+
+Extract the entire ZIP into one folder and run `解剖检查器.exe`. The package includes the model and the application. A separate Unreal Engine installation is not required.
+
 ## Features
 
 - Move and rotate the unbounded main plane, or add circular planes for local sections. Each disc has its own radius and each plane has its own separation distance.
